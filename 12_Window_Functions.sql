@@ -1,0 +1,1 @@
+SELECT product_id,quantity,ROW_NUMBER() OVER(ORDER BY quantity DESC) row_num,RANK() OVER(ORDER BY quantity DESC) rnk,DENSE_RANK() OVER(ORDER BY quantity DESC) dense_rnk FROM order_items;

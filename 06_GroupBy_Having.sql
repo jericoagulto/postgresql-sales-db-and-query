@@ -1,0 +1,1 @@
+SELECT customer_id,COUNT(*) orders FROM orders GROUP BY customer_id HAVING COUNT(*)>1;

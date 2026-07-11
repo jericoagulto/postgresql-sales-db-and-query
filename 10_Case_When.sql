@@ -1,0 +1,1 @@
+SELECT product_name,price,CASE WHEN price>=1000 THEN 'Premium' WHEN price>=100 THEN 'Mid-range' ELSE 'Budget' END AS tier FROM products;

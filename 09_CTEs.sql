@@ -1,0 +1,1 @@
+WITH sales_summary AS (SELECT product_id,SUM(quantity) qty FROM order_items GROUP BY product_id) SELECT p.product_name,qty FROM sales_summary s JOIN products p ON s.product_id=p.product_id;

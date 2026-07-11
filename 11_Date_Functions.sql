@@ -1,0 +1,2 @@
+SELECT order_id,EXTRACT(MONTH FROM order_date) AS month FROM orders;
+SELECT CURRENT_DATE;
